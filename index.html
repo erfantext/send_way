@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SendWay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="logo">SendWay</div>
+    <nav>
+      <a href="#home">صفحه اصلی</a>
+      <a href="#blog">وبلاگ</a>
+      <a href="#about">درباره ما</a>
+      <a href="#pricing">تعرفه‌ها</a>
+      <a href="#faq">سوالات متداول</a>
+      <a href="#rules">قوانین و مقررات</a>
+      <a href="#contact">تماس با ما</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn">ورود</button>
+      <button class="btn primary">ثبت نام</button>
+      <button class="btn cart-btn" id="cartBtn">🛒
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Cart Panel -->
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header">
+      <strong>🛒 سبد خرید</strong>
+      <button class="btn outline" id="closeCart">بستن</button>
+    </div>
+    <ul class="cart-items" id="cartItems"></ul>
+    <div class="cart-empty" id="cartEmpty">سبد خرید خالی است.</div>
+    <div class="cart-actions">
+      <button class="btn outline" id="clearCart">حذف همه</button>
+      <button class="btn primary" id="checkout">تسویه حساب</button>
+    </div>
+  </aside>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="bg"></div>
+    <div class="overlay"></div>
+    <div class="content container">
+      <div>
+        <h1>ارسال انبوه هدفمند با <span style="color:var(--primary)">SendWay</span></h1>
+        <p>بهترین تعرفه‌ها، سریع‌ترین پشتیبانی، مطمئن‌ترین خدمات</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="container" id="services">
+    <div class="section-title"><span class="dot"></span> با ما خدمات حرفه‌ای دریافت کنید</div>
+    <div class="services">
+      <div class="service"><div class="icon">📊</div><h3>گزارش‌گیری</h3><p>دریافت آمار دقیق کمپین‌ها</p></div>
+      <div class="service"><div class="icon">🎯</div><h3>هدفمند</h3><p>فیلتر دقیق بر اساس مخاطب</p></div>
+      <div class="service"><div class="icon">📨</div><h3>ارسال پیام</h3><p>اس‌ام‌اس و شبکه‌های اجتماعی</p></div>
+      <div class="service"><div class="icon">🤝</div><h3>پشتیبانی</h3><p>پاسخ‌گویی سریع و حرفه‌ای</p></div>
+      <div class="service"><div class="icon">🔒</div><h3>امنیت</h3><p>حفظ داده‌ها و محرمانگی</p></div>
+      <div class="service"><div class="icon">⚡</div><h3>سرعت</h3><p>ارسال پرسرعت و پایدار</p></div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-title"><span class="dot"></span> تعرفه‌ها</div>
+      <div class="plans" id="plans"></div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="container" id="resume">
+    <div class="section-title"><span class="dot"></span> کارنامه درخشان تیم آسترا</div>
+    <div class="stats">
+      <div class="stat"><div class="num" data-target="120">0</div><p>پروژه‌های موفق</p></div>
+      <div class="stat"><div class="num" data-target="80">0</div><p>مشتریان راضی</p></div>
+      <div class="stat"><div class="num" data-target="24">0</div><p>اعضای تیم</p></div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="container" id="team">
+    <div class="section-title"><span class="dot"></span> تیم آذر یزدان</div>
+    <div class="team-grid">
+      <div class="member"><div class="avatar"></div><strong>عضو ۱</strong><p class="ghost">سمت شغلی</p></div>
+      <div class="member"><div class="avatar"></div><strong>عضو ۲</strong><p class="ghost">سمت شغلی</p></div>
+      <div class="member"><div class="avatar"></div><strong>عضو ۳</strong><p class="ghost">سمت شغلی</p></div>
+      <div class="member"><div class="avatar"></div><strong>عضو ۴</strong><p class="ghost">سمت شغلی</p></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="container" id="faq">
+    <div class="section-title"><span class="dot"></span> سوالات متداول</div>
+    <div class="faq-item">
+      <div class="faq-q"><h4>ارسال‌ها چطور فیلتر می‌شن؟</h4><span class="faq-toggle">+</span></div>
+      <div class="faq-a"><p>بر اساس سن، موقعیت، علایق و… دسته‌بندی و فیلتر انجام می‌شود.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q"><h4>تسویه حساب چطور انجام می‌شود؟</h4><span class="faq-toggle">+</span></div>
+      <div class="faq-a"><p>پس از ثبت سفارش، درگاه امن بانکی نمایش داده می‌شود.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q"><h4>پشتیبانی ۲۴ ساعته دارید؟</h4><span class="faq-toggle">+</span></div>
+      <div class="faq-a"><p>بله، تیم پشتیبانی ما ۷/۲۴ کنار شماست.</p></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container footer-top">
+      <div class="fbox"><h4>لوگو سایت</h4><div class="brand">[لوگو اصلی]</div></div>
+      <div class="fbox"><h4>اینماد</h4><div class="brand" style="height:70px">[محل نماد اعتماد]</div></div>
+      <div class="fbox"><h4>لوگوی دوم</h4><div class="brand">[لوگو بعدی]</div></div>
+      <div class="fbox">
+        <h4>لینک‌های سریع</h4>
+        <div class="f-links">
+          <a href="#home">صفحه اصلی</a>
+          <a href="#pricing">تعرفه‌ها</a>
+          <a href="#faq">سوالات متداول</a>
+          <a href="#rules">قوانین و مقررات</a>
+        </div>
+      </div>
+      <div class="fbox">
+        <h4>تماس با ما</h4>
+        <div class="f-meta"><span>📞</span><span>021-000000 | 0912-000000</span></div>
+        <div class="f-meta"><span>✉️</span><span>info@sendway.com</span></div>
+        <div class="f-meta" style="margin-top:10px">
+          <a href="#">📷 اینستاگرام</a> • <a href="#">📘 فیسبوک</a> • <a href="#">🔗 لینکدین</a>
+        </div>
+        <div class="newsletter" style="margin-top:12px">
+          <input placeholder="ایمیل برای خبرنامه" />
+          <button class="btn primary">ثبت</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2025 SendWay — همه حقوق محفوظ است.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
